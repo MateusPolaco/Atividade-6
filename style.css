@@ -1,0 +1,71 @@
+:root {
+    --primary: #6200ea;
+    --secondary: #03dac6;
+    --bg: #121212;
+    --card: #1e1e1e;
+    --text: #ffffff;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+#quiz-container {
+    background-color: var(--card);
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    width: 90%;
+    max-width: 500px;
+    text-align: center;
+}
+
+h1 { color: var(--secondary); margin-bottom: 1.5rem; }
+
+.options-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+button {
+    padding: 12px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 8px;
+    background-color: #333;
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+button:hover {
+    background-color: var(--primary);
+}
+
+#feedback {
+    margin-top: 15px;
+    font-weight: bold;
+    min-height: 1.5em;
+}
+
+.correct { color: #4caf50; }
+.wrong { color: #f44336; }
+
+.hidden { display: none; }
+
+#restart-btn {
+    background-color: var(--secondary);
+    color: black;
+    font-weight: bold;
+    margin-top: 20px;
+    width: 100%;
+}
